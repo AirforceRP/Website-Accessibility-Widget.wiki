@@ -275,7 +275,7 @@ Widget doesn't work properly on mobile.
 4. **Get Help**
    - Search [GitHub Issues](https://github.com/airforcerp/Website-Accessibility-Widget/issues)
    - Open a new issue with details
-   - Email: accessibility@airforcerp.com
+   - Email: support@airforcerp.com
 
 ## Reporting Issues
 
