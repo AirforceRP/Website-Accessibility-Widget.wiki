@@ -88,9 +88,9 @@ If you prefer to host the files yourself, follow these steps:
 
 Download the following files from the [GitHub repository](https://github.com/airforcerp/Website-Accessibility-Widget):
 
-- `web/accessibility-plugin.js`
-- `web/accessibility-plugin.css`
-- `web/accessibility-config.js` (optional)
+- `accessibility-plugin.js`
+- `accessibility-plugin.css`
+- `accessibility-config.js` (optional)
 
 ### Step 2: Upload to Your Server
 
