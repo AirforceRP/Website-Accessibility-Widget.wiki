@@ -1,4 +1,3 @@
-# Architecture
 
 Understanding the codebase structure and how the Accessibility Widget works.
 
