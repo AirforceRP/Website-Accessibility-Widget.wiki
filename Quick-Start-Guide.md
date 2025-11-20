@@ -1,4 +1,4 @@
-# Quick Start Guide
+
 
 Get the Accessibility Widget up and running in 5 minutes!
 
